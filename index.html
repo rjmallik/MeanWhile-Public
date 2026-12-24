@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>MeanWhile: Watch With Friends</title>
+<meta name="description" content="Track where you are in shows, books and games, and talk about them with friends without spoilers.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a class="name" href="./"><img src="icon.png" alt="" width="44" height="44">MeanWhile</a>
+<h1>Talk about the show without spoiling it.</h1>
+<p class="lede">MeanWhile keeps track of where you are in shows, anime, books, games and music, and which friends are in them with you. Friends' notes stay hidden until you get there.</p>
+<p class="soon">Coming soon to iPhone and iPad</p>
+
+<section class="demo" aria-labelledby="try">
+<h2 id="try">See how it works</h2>
+<p>Maya is one episode ahead of you.</p>
+<div class="point"><div><small>You're at</small><strong id="at">S2E4</strong></div><button id="next" type="button">+1 ep</button></div>
+<div class="note"><small>Maya at S2E3</small><span>Nobody in this office has ever had a normal conversation.</span></div>
+<div id="later" aria-live="polite"></div>
+</section>
+
+<div class="shots">
+<img src="screenshots/1_for-you.jpg" width="506" height="1100" alt="The For You feed, showing friends at the same episode as you">
+<img src="screenshots/2_notes.jpg" width="506" height="1100" alt="Friends' notes from episodes you have already seen">
+<img src="screenshots/3_shelf.jpg" width="506" height="1100" alt="A shelf with a top 3 and the titles you're in the middle of">
+</div>
+
+<h2>What you can do</h2>
+<ul>
+<li><b>Keep your place in everything.</b> Shows, anime, movies, books, webtoons, games and music. Tap once when you finish the next one.</li>
+<li><b>See who's there with you.</b> Find out which friends are in the same title, and who is at the same point.</li>
+<li><b>Leave notes for friends to find.</b> A note sits at your exact point. Friends who aren't there yet are never sent it.</li>
+<li><b>Bring in what you already have.</b> Use an export file, a pasted list or screenshots.</li>
+<li><b>Show what you're into.</b> Pin a top 3 and make your own lists.</li>
+<li><b>Choose what you share.</b> Only friends you accept can see your shelf, and any title can be just for you.</li>
+</ul>
+
+<h2>Links</h2>
+<div class="links">
+<a href="support.html"><b>Support</b><span>Help and contact</span></a>
+<a href="privacy.html"><b>Privacy Policy</b><span>What we collect and why</span></a>
+<a href="terms.html"><b>Terms of Use</b><span>The rules for using MeanWhile</span></a>
+</div>
+<script>
+(function () {
+  var at = document.getElementById("at"), next = document.getElementById("next"), later = document.getElementById("later"), seen = false;
+  next.addEventListener("click", function () {
+    seen = !seen;
+    at.textContent = seen ? "S2E5" : "S2E4";
+    next.textContent = seen ? "Start over" : "+1 ep";
+    later.innerHTML = seen ? '<div class="note"><small>Maya at S2E5</small><span>Tell me when you get here, I need to talk about it.</span></div>' : "";
+  });
+})();
+</script>
+<footer>&copy; 2026 MeanWhile.</footer>
+</main>
+</body>
+</html>
