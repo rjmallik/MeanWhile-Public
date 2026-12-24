@@ -33,3 +33,4 @@ li b{color:var(--ink)}
 .links b{display:block}
 .links span{font-size:14px;color:var(--ink-3)}
 footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:14px;color:var(--ink-3)}
+.plain{color:var(--ink-2);margin:0 0 28px}
