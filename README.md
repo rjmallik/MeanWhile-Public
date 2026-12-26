@@ -44,7 +44,10 @@ Coming soon to iPhone and iPad. [Visit the website](https://rjmallik.github.io/M
 
 **Coming next**
 
-- Photos, videos and screen recordings on your notes, hidden until friends reach your point, just like the words.
+- Comment threads, reactions and an inbox
+- Photos, short videos, and links from YouTube, TikTok and Instagram, hidden until friends reach your point
+- Posts about any episode, chapter or scene you've reached, for friends or, one post at a time, for everyone
+- A shelf that keeps itself up to date from Apple Music, Letterboxd, ListenBrainz and Open Library
 
 Block or report anyone, and delete your account any time. Dark mode. Free, with no ads.
 

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Join me on MeanWhile</title>
+<meta name="description" content="Keep your place in shows, books and games, and talk about them with friends without spoilers.">
+<meta property="og:title" content="Join me on MeanWhile">
+<meta property="og:description" content="Keep your place in shows, books and games, and talk about them with friends without spoilers.">
+<meta property="og:image" content="https://rjmallik.github.io/MeanWhile-Public/icon.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a class="name" href="./"><img src="icon.png" alt="" width="44" height="44">MeanWhile</a>
+<h1 id="who">You're invited to MeanWhile</h1>
+<p class="lede">Keep your place in shows, books and games, and talk about them with friends without spoilers.</p>
+<p><a class="button" id="open" href="meanwhile://" hidden>Open in MeanWhile</a></p>
+<p id="hint" hidden>Don't have the app yet? Get it first, then tap this link again.</p>
+<p class="soon">Coming soon to iPhone and iPad</p>
+<script>
+(function () {
+  var name = decodeURIComponent(location.hash.slice(1)).toLowerCase();
+  if (!/^[a-z0-9_]{3,20}$/.test(name)) return;
+  document.getElementById("who").textContent = "@" + name + " invited you to MeanWhile";
+  var open = document.getElementById("open");
+  open.href = "meanwhile://add/" + name;
+  open.hidden = false;
+  document.getElementById("hint").hidden = false;
+})();
+</script>
+<footer>&copy; 2026 MeanWhile. Support: <a href="mailto:meanwhileappsupport@gmail.com">meanwhileappsupport@gmail.com</a></footer>
+</main>
+</body>
+</html>
