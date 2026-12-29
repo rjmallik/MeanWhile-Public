@@ -4,7 +4,7 @@
 
 MeanWhile is a social app for the shows, anime, movies, books, webtoons, games and music you're into. See who's at the same point as you, and talk about it. Friends' notes stay hidden until you get there.
 
-Coming soon to iPhone and iPad. [Visit the website](https://rjmallik.github.io/MeanWhile-Public/)
+**[Download on the App Store](https://apps.apple.com/us/app/meanwhile-watch-with-friends/id6851493276)** for iPhone and iPad. [Visit the website](https://rjmallik.github.io/MeanWhile-Public/)
 
 <p>
   <img src="screenshots/1_for-you.jpg" width="160" alt="The For You feed, showing friends at the same episode as you">
